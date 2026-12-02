@@ -34,8 +34,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.15 h1:5w2E7ndu7XOt6
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.15/go.mod h1:1WgfBCsJYL6E7T2QkkE8kQvo7uG+5+z2LpaQ9L6pjZs=
 github.com/aws/aws-sdk-go-v2/service/opensearch v1.89.1 h1:tp7vx9sgngi++stbN8j9MZ0rlgWe3FLH2VnQ1AqpChw=
 github.com/aws/aws-sdk-go-v2/service/opensearch v1.89.1/go.mod h1:3LpwvFg71++0f1XEqhywqUix2SKtd5nwtvoTa6uXzuI=
-github.com/aws/aws-sdk-go-v2/service/rds v1.135.1 h1:bQP0AMck1tiIxiF7I25ojBK+FBLtRbz7xJCkzaN+sv8=
-github.com/aws/aws-sdk-go-v2/service/rds v1.135.1/go.mod h1:hc7jT+fVlBr6jYuOM1uDQwynlPavUJBOZFs/7GMm9wc=
+github.com/aws/aws-sdk-go-v2/service/rds v1.136.0 h1:RwksDPSJ9gJI4l+FvdDc0YfsGR3plqIKheuyAphWyp0=
+github.com/aws/aws-sdk-go-v2/service/rds v1.136.0/go.mod h1:hc7jT+fVlBr6jYuOM1uDQwynlPavUJBOZFs/7GMm9wc=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1 h1:fOeEIKMlgwKbMFSNMM+pLo2NPRJ1dSKbaAuZYGXUVR0=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1/go.mod h1:xHaAZkbYuIc9UtLZxdoeyhzmx06g1paDjPkHgljJU/I=
 github.com/aws/smithy-go v1.28.11 h1:2aArhkXe0dFld6IFMlaVy47SbSdU/ZGbDaE7X2DjZkI=
