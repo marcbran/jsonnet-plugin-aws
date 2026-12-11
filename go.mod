@@ -5,12 +5,12 @@ go 1.26.0
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.11
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.353.0
-	github.com/aws/aws-sdk-go-v2/service/ecr v1.71.0
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.354.0
+	github.com/aws/aws-sdk-go-v2/service/ecr v1.71.1
 	github.com/aws/aws-sdk-go-v2/service/iam v1.71.0
-	github.com/aws/aws-sdk-go-v2/service/opensearch v1.90.0
+	github.com/aws/aws-sdk-go-v2/service/opensearch v1.91.0
 	github.com/aws/aws-sdk-go-v2/service/rds v1.137.1
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.0
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
 	github.com/marcbran/jpoet v0.30.0
 	github.com/marcbran/jsonnet-plugin-jsonnet v0.4.0
 	github.com/spf13/cobra v1.10.2
